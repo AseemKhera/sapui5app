@@ -1,0 +1,223 @@
+{
+  "_version": "1.90.0",
+  "sap.app": {
+    "id": "com.ak.sapui5app",
+    "type": "application",
+    "i18n": "i18n/i18n.properties",
+    "applicationVersion": {
+      "version": "0.0.1"
+    },
+    "title": "{{appTitle}}",
+    "description": "{{appDescription}}",
+    "resources": "resources.json",
+    "sourceTemplate": {
+      "id": "@sap/generator-fiori:basic",
+      "version": "1.34.0",
+      "toolsId": "6bbbc4e9-5512-44cf-88c3-8f2743d42d30"
+    },
+    "dataSources": {
+      "mainService": {
+        "uri": "/sap/opu/odata/sap/ZB84_EMP_SRV/",
+        "type": "OData",
+        "settings": {
+          "annotations": [],
+          "localUri": "localService/mainService/metadata.xml",
+          "odataVersion": "2.0"
+        }
+      }
+    }
+  },
+  "sap.ui": {
+    "technology": "UI5",
+    "icons": {
+      "icon": "",
+      "favIcon": "",
+      "phone": "",
+      "phone@2": "",
+      "tablet": "",
+      "tablet@2": ""
+    },
+    "deviceTypes": {
+      "desktop": true,
+      "tablet": true,
+      "phone": true
+    }
+  },
+  "sap.ui5": {
+    "flexEnabled": false,
+    "dependencies": {
+      "minUI5Version": "1.154.0",
+      "libs": {
+        "sap.m": {},
+        "sap.ui.core": {}
+      }
+    },
+    "contentDensities": {
+      "compact": true,
+      "cozy": true
+    },
+    "models": {
+      "i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "settings": {
+          "bundleName": "com.ak.sapui5app.i18n.i18n"
+        }
+      },
+      "oModel": {
+        "dataSource": "mainService",
+        "preload": true,
+        "settings": {}
+      }
+    },
+    "resources": {
+      "css": [
+        {
+          "uri": "css/style.css"
+        }
+      ]
+    },
+    "routing": {
+      "config": {
+        "routerClass": "sap.m.routing.Router",
+        "controlAggregation": "pages",
+        "controlId": "app",
+        "transition": "slide",
+        "type": "View",
+        "viewType": "XML",
+        "path": "com.ak.sapui5app.view",
+        "async": true
+      },
+      "routes": [
+        {
+          "name": "RouteView1",
+          "pattern": "",
+          "target": [
+            "TargetView1"
+          ]
+        },
+        {
+          "name": "RouteView2",
+          "pattern": "secondview",
+          "target": [
+            "TargetView2"
+          ]
+        },
+        {
+          "name": "RouteView3",
+          "pattern": "thirdview",
+          "target": [
+            "TargetView3"
+          ]
+        },
+        {
+          "name": "RouteView4",
+          "pattern": "fourthview",
+          "target": [
+            "TargetView4"
+          ]
+        },
+        {
+          "name": "RouteView5",
+          "pattern": "fifthview",
+          "target": [
+            "TargetView5"
+          ]
+        },
+        {
+          "name": "RouteView6",
+          "pattern": "sixthview",
+          "target": [
+            "TargetView6"
+          ]
+        },
+        {
+          "name": "RouteView7",
+          "pattern": "seventhview",
+          "target": [
+            "TargetView7"
+          ]
+        },
+        {
+          "name": "RouteView8",
+          "pattern": "eightview",
+          "target": [
+            "TargetView8"
+          ]
+        },
+        {
+          "name": "RouteView9",
+          "pattern": "ninthview",
+          "target": [
+            "TargetView9"
+          ]
+        },
+        {
+          "name": "RouteView10",
+          "pattern": "tenthview",
+          "target": [
+            "TargetView10"
+          ]
+        },
+        {
+          "name": "RouteView11",
+          "pattern": "eleventhview",
+          "target": [
+            "TargetView11"
+          ]
+        }
+      ],
+      "targets": {
+        "TargetView1": {
+          "id": "View1",
+          "name": "View1"
+        },
+        "TargetView2": {
+          "id": "View2",
+          "name": "View2"
+        },
+        "TargetView3": {
+          "id": "View3",
+          "name": "View3"
+        },
+        "TargetView4": {
+          "id": "View4",
+          "name": "View4"
+        },
+        "TargetView5": {
+          "id": "View5",
+          "name": "View5"
+        },
+        "TargetView6": {
+          "id": "View6",
+          "name": "View6"
+        },
+        "TargetView7": {
+          "id": "View7",
+          "name": "View7"
+        },
+        "TargetView8": {
+          "id": "View8",
+          "name": "View8"
+        },
+        "TargetView9": {
+          "id": "View9",
+          "name": "View9"
+        },
+        "TargetView10": {
+          "id": "View10",
+          "name": "View10"
+        },
+        "TargetView11": {
+          "id": "View11",
+          "name": "View11"
+        }
+      }
+    },
+    "rootView": {
+      "viewName": "com.ak.sapui5app.view.App",
+      "type": "XML",
+      "id": "App",
+      "async": true
+    }
+  }
+}

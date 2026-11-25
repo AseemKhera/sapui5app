@@ -1,0 +1,48 @@
+<mvc:View controllerName="com.ak.sapui5app.controller.View6"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:l="sap.ui.layout">    <!-- Namespace for Grid -->
+    <Page id = "page6" title ="View 6-Grid Layout" showNavButton="true" navButtonPress="OnGoBack">
+        <content>
+            <Panel headerText="Employee Details" class="sapUiSmallMargin" width="auto" expandable="true" expanded="true">
+                <l:Grid defaultSpan="XL6 L6 M6 S12" vSpacing="0">
+                    <l:content>
+
+                        <Label text="Email" class="sapUiTinyMarginTop"></Label>
+                        <Input ></Input>
+
+                        <Label text="Phone No." class="sapUiTinyMarginTop"></Label>
+                        <Input ></Input>
+
+                        <Label text="Fax" class="sapUiTinyMarginTop"></Label>
+                        <Input ></Input>
+                    </l:content>
+                </l:Grid>
+            </Panel>
+
+            <!-- <Text text="Grid Layout" class="sapMH1FontSize" width="100%" textAlign="Center"></Text> -->
+
+
+            <!-- <VBox>
+                <Label text="Preferred Mode of Contact" class="sapUiTinyMargin" design="Bold" required="true"></Label>
+                <Input id="oIpMode" width="30%" class="sapUiSmallMarginBegin" liveChange="onInputMode"></Input>
+
+                <Label id="oIpEmail" text="Email" class="sapUiTinyMargin"></Label>
+                <Input width="30%" class="sapUiSmallMarginBegin"></Input>
+
+                <Label id="oIpPhone" text="Phone No." class="sapUiTinyMargin"></Label>
+                <Input width="30%" class="sapUiSmallMarginBegin"></Input>
+
+                <Label id="oIpFax" text="Fax" class="sapUiTinyMargin"></Label>
+                <Input width="30%" class="sapUiSmallMarginBegin"></Input>
+            </VBox> -->
+        </content>
+        <footer>
+            <Bar>
+                <contentRight>
+                    <Button text="Go to 7th View" type="Emphasized" press="goToView7"></Button>
+                </contentRight>
+            </Bar>
+        </footer>
+    </Page>
+</mvc:View>

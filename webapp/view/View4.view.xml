@@ -1,0 +1,21 @@
+<mvc:View controllerName="com.ak.sapui5app.controller.View4"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id = "page4" title ="View 4-Traffic light" showNavButton="true" navButtonPress="OnGoBack">
+        <content>
+            <Text text="Traffic Signal Demo" class="sapMH1FontSize" width="100%" textAlign="Center"></Text>
+            <Label text="Traffic signal light" class="sapUiTinyMargin" design="Bold" required="true"></Label>
+            <Input id="oIpColor" width="30%" class="sapUiSmallMarginBegin" liveChange="onInputColor"></Input>
+            <Button id="oBtnRed" text="Red" class="sapUiSmallMarginBegin"></Button>
+            <Button id="oBtnGreen" text="Green" class="sapUiSmallMarginBegin" press="OnGreen"></Button>
+            <Button id="oBtnBlue" text="Blue" class="sapUiSmallMarginBegin"></Button>
+        </content>
+        <footer>
+            <Bar>
+                <contentRight>
+                    <Button text="Go to 5th View" type="Emphasized" press="goToView5"></Button>
+                </contentRight>
+            </Bar>
+        </footer>
+    </Page>
+</mvc:View>

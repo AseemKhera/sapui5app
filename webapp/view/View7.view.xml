@@ -1,0 +1,78 @@
+<mvc:View controllerName="com.ak.sapui5app.controller.View7"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:l="sap.ui.layout">    <!-- Namespace for Grid -->
+    <Page id = "page7" title ="View 7-Grid Layout Random " showNavButton="true" navButtonPress="OnGoBack">
+        <content>
+            <Panel headerText="Employee Details" class="sapUiSmallMargin" width="auto" expandable="true" expanded="true">
+                <l:Grid vSpacing="0">
+                    <l:content>
+
+                        <Label text="Employee Name" class="sapUiTinyMarginTop">
+                            <!-- Aggregation Layout data -->
+                            <layoutData>
+                                <l:GridData spanL="2">
+                                </l:GridData>
+                            </layoutData>
+                        </Label>
+                        <Input >
+                            <layoutData>
+                                <l:GridData spanL="3">
+                                </l:GridData>
+                            </layoutData>
+                        </Input>
+
+                        <Label text="Employee Skill" class="sapUiTinyMarginTop">
+                            <layoutData>
+                                <l:GridData spanL="2" linebreak="true">
+                                </l:GridData>
+                            </layoutData>
+                        </Label>
+
+                        <Input >
+                            <layoutData>
+                                <l:GridData spanL="3">
+                                </l:GridData>
+                            </layoutData>
+                        </Input>
+
+                        <Label text="Employee Age" class="sapUiTinyMarginTop">
+                            <layoutData>
+                                <l:GridData spanL="2">
+                                </l:GridData>
+                            </layoutData>
+                        </Label>
+                        <Input >
+                            <layoutData>
+                                <l:GridData spanL="3">
+                                </l:GridData>
+                            </layoutData>
+                        </Input>
+
+                        <Label text="Employee Address" class="sapUiTinyMarginTop">
+                            <layoutData>
+                                <l:GridData spanL="2" linebreakL="true">
+                                </l:GridData>
+                            </layoutData>
+                        </Label>
+                        <Input >
+                            <layoutData>
+                                <l:GridData spanL="3">
+                                </l:GridData>
+                            </layoutData>
+                        </Input>
+
+                    </l:content>
+                </l:Grid>
+            </Panel>
+        </content>
+        <footer>
+            <Bar>
+                <contentRight>
+                    <Button text="Go to 8th View" type="Emphasized" press="goToView8"></Button>
+                </contentRight>
+            </Bar>
+        </footer>
+
+    </Page>
+</mvc:View>

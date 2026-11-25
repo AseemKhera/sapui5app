@@ -1,0 +1,31 @@
+<mvc:View controllerName="com.ak.sapui5app.controller.View10"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:l="sap.ui.layout"
+    xmlns:core="sap.ui.core"
+    xmlns:f= "sap.ui.layout.form">
+
+    <Page id = "page10" title ="View 10- Flexbox" showNavButton="true" navButtonPress="OnGoBack">
+        <content>
+            <FlexBox justifyContent="Center" alignItems="Center" height="100%">
+
+                <VBox >
+                    <Label text = "User Name"></Label>
+                    <Input ></Input>
+                    <Label text = "Password"></Label>
+                    <Input type="Password"></Input>
+                </VBox>
+
+            </FlexBox>
+
+        </content>
+        <footer>
+            <Bar>
+                <contentRight>
+                    <Button text="Go to 11th View" type="Emphasized" press="goToView11"></Button>
+                </contentRight>
+            </Bar>
+        </footer>
+
+    </Page>
+</mvc:View>

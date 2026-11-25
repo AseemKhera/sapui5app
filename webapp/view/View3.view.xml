@@ -1,0 +1,17 @@
+<mvc:View controllerName="com.ak.sapui5app.controller.View3"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id = "page3" title ="This is View 3" showNavButton="true" navButtonPress="OnGoBack">
+        <content>
+            <!-- <Button text="Go Back" icon="sap-icon://nav-back" type="Emphasized" press="OnGoBack"></Button> -->
+            <Text id="oTxtHead" text= "Welcome to UI World" width="100%" textAlign="Center" class="sapMH1FontSize"></Text>
+            <Label text="Enter your Name" class="sapUiTinyMargin" design="Bold" required="true"></Label>
+            <Input id="oIpEName" width="30%" class="sapUiSmallMarginBegin" liveChange="onInput"></Input>
+
+            <Button id="oBtnClick" text="Click Me" type="Success" class="sapUiSmallMarginBegin" press="onBtnClick" enabled="false"></Button>
+            <Button text="Goto 4th View" icon= "sap-icon://navigation-right-arrow" type="Emphasized" press="goToFourth" iconFirst="false"></Button>
+        </content>
+
+    </Page>
+
+</mvc:View>

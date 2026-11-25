@@ -1,0 +1,9 @@
+<mvc:View controllerName="com.ak.sapui5app.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id = "page1" title ="This is View 1">
+        <content>
+            <Button text="Goto 2nd View" icon= "sap-icon://navigation-right-arrow" type="Emphasized" press="onPress1" iconFirst="false" tooltip="click to go to view 2"></Button>
+        </content>
+    </Page>
+</mvc:View>

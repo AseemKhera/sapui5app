@@ -1,0 +1,31 @@
+<mvc:View controllerName="com.ak.sapui5app.controller.View2"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id = "page2" title ="This is View 2" showNavButton="true" navButtonPress="OnGoBack">
+        <content>
+            <!-- <Button text="Go Back" icon="sap-icon://nav-back" type="Emphasized" press="OnGoBack"></Button> -->
+            <Text id="oTxtHeader" text= "Welcome to UI World" width="100%" textAlign="Center" class="sapMH1FontSize"></Text>
+            <Label text="Enter your Name" class="sapUiTinyMargin" design="Bold" required="true"></Label>
+            <Input id="oIpName" width="30%" class="sapUiSmallMarginBegin" value=""></Input>
+            <Label text="Enter Alignment" class="sapUiTinyMargin" design="Bold" required="true"></Label>
+            <Input id="oIpAlign" width="30%" class="sapUiSmallMarginBegin" value=""></Input>
+            <Button id="oBtnSubmit" text="Submit" type="Success" class="sapUiSmallMarginBegin" press="onSubmit"></Button>
+        </content>
+
+        <footer>
+            <Bar>
+                <contentLeft>
+                    <Button text="Left" type="Emphasized"></Button>
+                </contentLeft>
+                <contentMiddle>
+                    <Button text="Middle" type="Emphasized"></Button>
+                </contentMiddle>
+                <contentRight>
+                    <Button text="Right" type="Emphasized" press="goToView3"></Button>
+                </contentRight>
+            </Bar>
+        </footer>
+
+    </Page>
+
+</mvc:View>

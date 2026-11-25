@@ -1,0 +1,35 @@
+<mvc:View controllerName="com.ak.sapui5app.controller.View9"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:l="sap.ui.layout"
+    xmlns:core="sap.ui.core"
+    xmlns:f= "sap.ui.layout.form">
+
+    <Page id = "page9" title ="View 9- Vbox Hbox" showNavButton="true" navButtonPress="OnGoBack">
+        <content>
+            <HBox class="sapUiMediumMargin">
+                <VBox >
+                    <Label text = "Employee Id"></Label>
+                    <Input ></Input>
+                </VBox>
+                <VBox class="sapUiSmallMarginBegin">
+                    <Label text = "Name"></Label>
+                    <Input ></Input>
+                </VBox>
+                <VBox class="sapUiSmallMarginBegin">
+                    <Label text = "Designation"></Label>
+                    <Input ></Input>
+                </VBox>
+            </HBox>
+
+        </content>
+        <footer>
+            <Bar>
+                <contentRight>
+                    <Button text="Go to 10th View" type="Emphasized" press="goToView10"></Button>
+                </contentRight>
+            </Bar>
+        </footer>
+
+    </Page>
+</mvc:View>

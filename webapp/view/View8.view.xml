@@ -1,0 +1,69 @@
+<mvc:View controllerName="com.ak.sapui5app.controller.View8"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:l="sap.ui.layout"
+    xmlns:core="sap.ui.core"
+    xmlns:f= "sap.ui.layout.form">
+
+    <Page id = "page8" title ="View 8- Simple Layout-Grouping" showNavButton="true" navButtonPress="OnGoBack">
+        <content>
+
+            <f:SimpleForm title="Employee Details" editable="true" layout="ResponsiveGridLayout" labelSpanL="3" emptySpanL="0" columnsL="3" columnsM="3">
+                <f:content>
+                    <core:Title text="Basic Details"></core:Title>
+                    <Label text="Employee ID"></Label>
+                    <Input ></Input>
+
+                    <Label text="Name"></Label>
+                    <Input ></Input>
+
+                    <Label text="Designation"></Label>
+                    <Input ></Input>
+
+                    <core:Title text="Other Details"></core:Title>
+                    <Label text="Email"></Label>
+                    <Input ></Input>
+
+                    <Label text="Phone No."></Label>
+                    <Input ></Input>
+
+                    <core:Title text="Salary Details"></core:Title>
+                    <Label text="Salary"></Label>
+                    <Input ></Input>
+                </f:content>
+
+            </f:SimpleForm>
+
+            <f:SimpleForm title="Simple Form with Label and Text Elements Only" editable="true">
+                <f:content>
+                    <Label text="Employee ID"></Label>
+                    <Text text="1234567890"></Text>
+
+                    <Label text="Name"></Label>
+                    <Text text="Test Employee"></Text>
+
+                    <Label text="Designation"></Label>
+                    <Text text="Team Lead"></Text>
+
+                    <Label text="Email"></Label>
+                    <Text text="testemp@gmail.com"></Text>
+
+                    <Label text="Phone No."></Label>
+                    <Text text="+91 98888754321"></Text>
+
+                    <Label text="Salary"></Label>
+                    <Text text="2000000"></Text>
+                </f:content>
+
+            </f:SimpleForm>
+        </content>
+        <footer>
+            <Bar>
+                <contentRight>
+                    <Button text="Go to 9th View" type="Emphasized" press="goToView9"></Button>
+                </contentRight>
+            </Bar>
+        </footer>
+
+    </Page>
+</mvc:View>
