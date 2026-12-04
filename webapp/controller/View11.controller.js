@@ -11,7 +11,7 @@ sap.ui.define([
             history.go(-1);
         },
 
-        goToView11: function () {
+        goToView12: function () {
 
             this.getOwnerComponent().getRouter().navTo("RouteView12")
         }

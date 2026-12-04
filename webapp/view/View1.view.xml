@@ -3,7 +3,65 @@
     xmlns="sap.m">
     <Page id = "page1" title ="This is View 1">
         <content>
-            <Button text="Goto 2nd View" icon= "sap-icon://navigation-right-arrow" type="Emphasized" press="onPress1" iconFirst="false" tooltip="click to go to view 2"></Button>
+            <FlexBox justifyContent="Center" alignItems="Center" height="100%">
+                <VBox >
+                    <HBox >
+                        <Button text="Goto 2nd View" icon= "sap-icon://navigation-right-arrow" type="Emphasized" press="onPress1" iconFirst="false" tooltip="click to go to view 2"></Button>
+                        <Label text="Header and Alignment" class="sapUiTinyMargin"></Label>
+                    </HBox>
+
+                    <HBox >
+                        <Button text="Goto 3rd View" type="Emphasized" press="goToView3"></Button>
+                        <Label text="Enable/Disable Control" class="sapUiTinyMargin"></Label>
+                    </HBox>
+
+                    <HBox >
+                        <Button text="Goto 4th View" type="Emphasized" press="goToView4"></Button>
+                        <Label text="Traffic Signal Demo" class="sapUiTinyMargin"></Label>
+                    </HBox>
+
+                    <HBox >
+                        <Button text="Goto 5th View" type="Emphasized" press="goToView5"></Button>
+                        <Label text="Preferred Contact Demo" class="sapUiTinyMargin"></Label>
+
+                    </HBox >
+
+                    <HBox >
+                        <Button text="Goto 6th View" type="Emphasized" press="goToView6"></Button>
+                        <Label text="Preferred Contact Demo" class="sapUiTinyMargin"></Label>
+                    </HBox >
+
+                    <HBox >
+                        <Button text="Goto 7th View" type="Emphasized" press="goToView7"></Button>
+                        <Label text="Grid Layout" class="sapUiTinyMargin"></Label>
+                    </HBox >
+
+                    <HBox >
+                        <Button text="Goto 8th View" type="Emphasized" press="goToView8"></Button>
+                        <Label text="Simple Layout-Grouping" class="sapUiTinyMargin"></Label>
+                    </HBox >
+
+                    <HBox >
+                        <Button text="Goto 9th View" type="Emphasized" press="goToView9"></Button>
+                        <Label text="Vbox Hbox" class="sapUiTinyMargin"></Label>
+                    </HBox >
+
+                    <HBox >
+                        <Button text="Goto 10th View" type="Emphasized" press="goToView10"></Button>
+                        <Label text="Flexbox" class="sapUiTinyMargin"></Label>
+                    </HBox >
+
+                    <HBox >
+                        <Button text="Goto 11th View" type="Emphasized" press="goToView11"></Button>
+                        <Label text="Table-Odata Model" class="sapUiTinyMargin"></Label>
+                    </HBox >
+
+                    <HBox >
+                        <Button text="Goto 12th View" type="Emphasized" press="goToView12"></Button>
+                        <Label text="Table-Json Model" class="sapUiTinyMargin"></Label>
+                    </HBox >
+                </VBox>
+            </FlexBox>
         </content>
     </Page>
 </mvc:View>

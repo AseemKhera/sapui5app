@@ -63,6 +63,11 @@
           "bundleName": "com.ak.sapui5app.i18n.i18n"
         }
       },
+      "": {
+        "dataSource": "mainService",
+        "preload": true,
+        "settings": {}
+      },
       "oModel": {
         "dataSource": "mainService",
         "preload": true,
@@ -164,6 +169,13 @@
           "target": [
             "TargetView11"
           ]
+        },
+        {
+          "name": "RouteView12",
+          "pattern": "twelvethview",
+          "target": [
+            "TargetView12"
+          ]
         }
       ],
       "targets": {
@@ -210,6 +222,10 @@
         "TargetView11": {
           "id": "View11",
           "name": "View11"
+        },
+        "TargetView12": {
+          "id": "View12",
+          "name": "View12"
         }
       }
     },

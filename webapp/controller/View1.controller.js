@@ -9,6 +9,46 @@ sap.ui.define([
         onPress1: function () {
             //alert("Hello World!");
             this.getOwnerComponent().getRouter().navTo("RouteView2")
+        },
+
+        goToView3: function () {
+            this.getOwnerComponent().getRouter().navTo("RouteView3")
+        },
+
+        goToView4: function () {
+            this.getOwnerComponent().getRouter().navTo("RouteView4")
+        },
+
+        goToView5: function () {
+            this.getOwnerComponent().getRouter().navTo("RouteView5")
+        },
+
+        goToView6: function () {
+            this.getOwnerComponent().getRouter().navTo("RouteView6")
+        },
+
+        goToView7: function () {
+            this.getOwnerComponent().getRouter().navTo("RouteView7")
+        },
+
+        goToView8: function () {
+            this.getOwnerComponent().getRouter().navTo("RouteView8")
+        },
+
+        goToView9: function () {
+            this.getOwnerComponent().getRouter().navTo("RouteView9")
+        },
+
+        goToView10: function () {
+            this.getOwnerComponent().getRouter().navTo("RouteView10")
+        },
+
+        goToView11: function () {
+            this.getOwnerComponent().getRouter().navTo("RouteView11")
+        },
+
+        goToView12: function () {
+            this.getOwnerComponent().getRouter().navTo("RouteView12")
         }
     });
 });
