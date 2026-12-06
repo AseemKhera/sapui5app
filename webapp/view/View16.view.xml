@@ -1,0 +1,20 @@
+<mvc:View xmlns:table="sap.ui.table" controllerName="com.ak.sapui5app.controller.View16"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:l="sap.ui.layout"
+    xmlns:core="sap.ui.core"
+    xmlns:f= "sap.ui.layout.form">
+
+    <Page id = "page16" title ="View 16 - Sorting and Grouping " showNavButton="true" navButtonPress="OnGoBack">
+        <content>
+        </content>
+        <footer>
+            <Bar>
+                <contentRight>
+                    <Button text="Go to 17th View" type="Emphasized" press="goToView17"></Button>
+                </contentRight>
+            </Bar>
+        </footer>
+
+    </Page>
+</mvc:View>

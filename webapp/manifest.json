@@ -176,6 +176,34 @@
           "target": [
             "TargetView12"
           ]
+        },
+        {
+          "name": "RouteView13",
+          "pattern": "thiteenthview",
+          "target": [
+            "TargetView13"
+          ]
+        },
+        {
+          "name": "RouteView14",
+          "pattern": "fourteenthview",
+          "target": [
+            "TargetView14"
+          ]
+        },
+        {
+          "name": "RouteView15",
+          "pattern": "fifteenthview",
+          "target": [
+            "TargetView15"
+          ]
+        },
+        {
+          "name": "RouteView16",
+          "pattern": "sixteenthview",
+          "target": [
+            "TargetView16"
+          ]
         }
       ],
       "targets": {
@@ -226,6 +254,22 @@
         "TargetView12": {
           "id": "View12",
           "name": "View12"
+        },
+        "TargetView13": {
+          "id": "View13",
+          "name": "View13"
+        },
+        "TargetView14": {
+          "id": "View14",
+          "name": "View14"
+        },
+        "TargetView15": {
+          "id": "View15",
+          "name": "View15"
+        },
+        "TargetView16": {
+          "id": "View16",
+          "name": "View16"
         }
       }
     },

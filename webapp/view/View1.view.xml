@@ -1,7 +1,7 @@
 <mvc:View controllerName="com.ak.sapui5app.controller.View1"
     xmlns:mvc="sap.ui.core.mvc"
     xmlns="sap.m">
-    <Page id = "page1" title ="This is View 1">
+    <Page id = "page1" title ="This is View 1 - Main Page">
         <content>
             <FlexBox justifyContent="Center" alignItems="Center" height="100%">
                 <VBox >
@@ -60,6 +60,27 @@
                         <Button text="Goto 12th View" type="Emphasized" press="goToView12"></Button>
                         <Label text="Table-Json Model" class="sapUiTinyMargin"></Label>
                     </HBox >
+
+                    <HBox >
+                        <Button text="Goto 13th View" type="Emphasized" press="goToView13"></Button>
+                        <Label text="Multivalue UI Elements " class="sapUiTinyMargin"></Label>
+                    </HBox >
+
+                    <HBox >
+                        <Button text="Goto 14th View" type="Emphasized" press="goToView14"></Button>
+                        <Label text="Fragments and Dialogs " class="sapUiTinyMargin"></Label>
+                    </HBox >
+
+                    <HBox >
+                        <Button text="Goto 15th View" type="Emphasized" press="goToView15"></Button>
+                        <Label text="Filtering " class="sapUiTinyMargin"></Label>
+                    </HBox >
+
+                    <HBox >
+                        <Button text="Goto 16th View" type="Emphasized" press="goToView16"></Button>
+                        <Label text="Sorting and Grouping " class="sapUiTinyMargin"></Label>
+                    </HBox >
+
                 </VBox>
             </FlexBox>
         </content>
