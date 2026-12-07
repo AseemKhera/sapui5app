@@ -1,0 +1,30 @@
+<c:FragmentDefinition xmlns="sap.m"
+    xmlns:c="sap.ui.core">
+    <Dialog title="Select Employee" contentWidth="40%" contentHeight="40%">
+        <Table items="{/EmployeeSet}">
+            <headerToolbar>
+                <Toolbar >
+                    <Title text="Employee List"></Title>
+                </Toolbar>
+            </headerToolbar>
+            <columns>
+                <Column >
+                    <Text text="Employee ID"></Text>
+                </Column>
+                <Column >
+                    <Text text="Employee Name"></Text>
+                </Column>
+            </columns>
+
+            <items>
+                <ColumnListItem type="Active" press="onRowSel">
+                    <Text text="{Empid}"></Text>
+                    <Text text="{Name}"></Text>
+                </ColumnListItem>
+            </items>
+        </Table>
+        <beginButton>
+            <Button text="Close" type="Reject" press="onCloseF4Help"></Button>
+        </beginButton>
+    </Dialog>
+</c:FragmentDefinition>

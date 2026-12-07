@@ -5,8 +5,23 @@
     xmlns:core="sap.ui.core"
     xmlns:f= "sap.ui.layout.form">
 
-    <Page id = "page15" title ="View 15 - Filtering" showNavButton="true" navButtonPress="OnGoBack">
+    <Page id = "page15" title ="View 15 - Value Help - Fragments and Dialogs" showNavButton="true" navButtonPress="OnGoBack">
         <content>
+            <!-- Load the Employee Table Fragment
+            <core:Fragment fragmentName="com.ak.sapui5app.fragments.EmpTable"/> -->
+
+            <f:SimpleForm title="Value Help Dialog Demo" editable="true" layout="ResponsiveGridLayout" labelSpanL="4" labelSpanM="4" emptySpanL="4" emptySpanM="4">
+                <f:content>
+
+                    <!-- Input -->
+                    <Label text="Enter the Employee ID"></Label>
+                    <Input id="oIpEmpid" showValueHelp="true" valueHelpRequest="onEmpidF4Help"></Input>
+
+
+                </f:content>
+
+            </f:SimpleForm>
+
         </content>
         <footer>
             <Bar>

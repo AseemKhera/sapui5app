@@ -76,7 +76,7 @@
 
                     <HBox >
                         <Button text="Goto 15th View" type="Emphasized" press="goToView15"></Button>
-                        <Label text="Fragments and Dialogs " class="sapUiTinyMargin"></Label>
+                        <Label text="Value Help - Fragments and Dialogs " class="sapUiTinyMargin"></Label>
                     </HBox >
 
                     <HBox >
