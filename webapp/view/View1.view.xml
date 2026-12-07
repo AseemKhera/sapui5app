@@ -1,9 +1,12 @@
 <mvc:View controllerName="com.ak.sapui5app.controller.View1"
     xmlns:mvc="sap.ui.core.mvc"
-    xmlns="sap.m">
+    xmlns="sap.m"
+    xmlns:f="sap.ui.layout.form">
     <Page id = "page1" title ="This is View 1 - Main Page">
         <content>
             <FlexBox justifyContent="Center" alignItems="Center" height="100%">
+                <!-- <f:SimpleForm title="Group 1" editable="true" layout="ResponsiveGridLayout" labelSpanL="3" emptySpanL="3" columnsL="3" columnsM="3"> -->
+                <!-- <f:content> -->
                 <VBox >
                     <HBox >
                         <Button text="Goto 2nd View" icon= "sap-icon://navigation-right-arrow" type="Emphasized" press="onPress1" iconFirst="false" tooltip="click to go to view 2"></Button>
@@ -63,26 +66,34 @@
 
                     <HBox >
                         <Button text="Goto 13th View" type="Emphasized" press="goToView13"></Button>
-                        <Label text="Multivalue UI Elements " class="sapUiTinyMargin"></Label>
+                        <Label text="List UI Element" class="sapUiTinyMargin"></Label>
                     </HBox >
 
                     <HBox >
                         <Button text="Goto 14th View" type="Emphasized" press="goToView14"></Button>
-                        <Label text="Fragments and Dialogs " class="sapUiTinyMargin"></Label>
+                        <Label text="Multivalue UI Elements " class="sapUiTinyMargin"></Label>
                     </HBox >
 
                     <HBox >
                         <Button text="Goto 15th View" type="Emphasized" press="goToView15"></Button>
-                        <Label text="Filtering " class="sapUiTinyMargin"></Label>
+                        <Label text="Fragments and Dialogs " class="sapUiTinyMargin"></Label>
                     </HBox >
 
                     <HBox >
                         <Button text="Goto 16th View" type="Emphasized" press="goToView16"></Button>
+                        <Label text="Filtering " class="sapUiTinyMargin"></Label>
+                    </HBox >
+
+                    <HBox >
+                        <Button text="Goto 17th View" type="Emphasized" press="goToView17"></Button>
                         <Label text="Sorting and Grouping " class="sapUiTinyMargin"></Label>
                     </HBox >
 
                 </VBox>
             </FlexBox>
+            <!-- </f:content> -->
+            <!-- </f:SimpleForm> -->
+
         </content>
     </Page>
 </mvc:View>

@@ -5,11 +5,53 @@
     xmlns:core="sap.ui.core"
     xmlns:f= "sap.ui.layout.form">
 
-    <Page id = "page14" title ="View 14 - Fragments and Dialogs" showNavButton="true" navButtonPress="OnGoBack">
+    <Page id = "page14" title ="View 14 - Multivalue UI Elements" showNavButton="true" navButtonPress="OnGoBack">
         <content>
+            <f:SimpleForm title="Multi value UI Elemenets" editable="true" layout="ResponsiveGridLayout" labelSpanL="2" labelSpanM="2" emptySpanL="3" emptySpanM="3">
+                <f:content>
+
+                    <!-- Select Box -->
+                    <Label text="Select Box"></Label>
+                    <Select id="oSBName" items="{/EmployeeSet}" change="onSelect">
+                        <items>
+                            <core:Item text="{Name}" key="{Name}"></core:Item>
+                        </items>
+                    </Select>
+
+                    <!-- Combo Box -->
+                    <Label text="Combo Box"></Label>
+                    <ComboBox id="oCBName" items="{/EmployeeSet}" selectionChange="onCBSel">
+                        <items>
+                            <core:Item text="{Name}" key="{Name}"></core:Item>
+                        </items>
+                    </ComboBox >
+
+                    <!-- Multi Combo Box -->
+                    <Label text="Multi Combo Box"></Label>
+                    <MultiComboBox id="oMCBName" items="{/EmployeeSet}" selectionFinish="onMCBSel" showSelectAll="true">
+                        <items>
+                            <core:Item text="{Name}" key="{Name}"></core:Item>
+                        </items>
+                    </MultiComboBox >
+
+                    <!-- Radio Button Group -->
+                    <RadioButtonGroup id="RBGName" buttons="{/EmployeeSet}" select="onRBSel" columns="2">
+                        <buttons>
+                            <RadioButton text="{Name}"></RadioButton>
+                        </buttons>
+                    </RadioButtonGroup>
+
+                </f:content>
+
+            </f:SimpleForm>
+
         </content>
         <footer>
             <Bar>
+                <contentMiddle>
+                    <Button text="Submit" type="Emphasized" press="onSubmit"></Button>
+                </contentMiddle>
+
                 <contentRight>
                     <Button text="Go to 15th View" type="Emphasized" press="goToView15"></Button>
                 </contentRight>
