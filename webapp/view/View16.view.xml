@@ -5,8 +5,35 @@
     xmlns:core="sap.ui.core"
     xmlns:f= "sap.ui.layout.form">
 
-    <Page id = "page16" title ="View 16 - Sorting and Grouping " showNavButton="true" navButtonPress="OnGoBack">
+    <Page id = "page16" title ="View 16 - Filtering " showNavButton="true" navButtonPress="OnGoBack">
         <content>
+
+            <!-- <Table items="{/EmployeeSet}">
+                <headerToolbar>
+                    <Toolbar >
+                        <Title text="Employee Details"></Title>
+                    </Toolbar>
+                </headerToolbar>
+                <columns>
+                    <Column >
+                        <Text text="Employee ID"></Text>
+                    </Column>
+                    <Column >
+                        <Text text="Employee Name"></Text>
+                    </Column>
+                    <Column >
+                        <Text text="Designation"></Text>
+                    </Column>
+                </columns>
+                <items>
+                    <ColumnListItem >
+                        <Text text="{Empid}"></Text>
+                        <Text text="{Name}"></Text>
+                        <Text text="{Desig}"></Text>
+                    </ColumnListItem>
+                </items>
+            </Table> -->
+
         </content>
         <footer>
             <Bar>

@@ -89,6 +89,30 @@
                         <Label text="Sorting and Grouping " class="sapUiTinyMargin"></Label>
                     </HBox >
 
+                    <HBox >
+                        <Button text="Goto 18th View" type="Emphasized" press="goToView18"></Button>
+                        <Label text="Read Operation " class="sapUiTinyMargin"></Label>
+                    </HBox >
+
+                    <HBox >
+                        <Button text="Goto 19th View" type="Emphasized" press="goToView19"></Button>
+                        <Label text="Formatter, Binding, EXprt XL " class="sapUiTinyMargin"></Label>
+                    </HBox >
+
+                    <HBox >
+                        <Button text="Goto 20th View" type="Emphasized" press="goToView20"></Button>
+                        <Label text="Base controller, Create " class="sapUiTinyMargin"></Label>
+                    </HBox >
+
+                    <HBox >
+                        <Button text="Goto 21st View" type="Emphasized" press="goToView21"></Button>
+                        <Label text="Update Delete " class="sapUiTinyMargin"></Label>
+                    </HBox >
+
+                    <HBox >
+                        <Button text="Goto 22nd View" type="Emphasized" press="goToView22"></Button>
+                        <Label text="Association, Navigation " class="sapUiTinyMargin"></Label>
+                    </HBox >
                 </VBox>
             </FlexBox>
             <!-- </f:content> -->
