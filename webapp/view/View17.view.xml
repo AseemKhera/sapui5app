@@ -1,0 +1,124 @@
+<mvc:View xmlns:table="sap.ui.table" controllerName="com.ak.sapui5app.controller.View17"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:l="sap.ui.layout"
+    xmlns:core="sap.ui.core"
+    xmlns:f= "sap.ui.layout.form">
+
+    <Page id = "page17" title ="View 17 - Sorting and Grouping " showNavButton="true" navButtonPress="OnGoBack">
+        <content>
+
+            <Panel headerText="Filter / Sort Employees" width="auto" class="sapUiSmallMargin" expandable="true" expanded="true">
+
+                <f:SimpleForm editable="true" layout="ResponsiveGridLayout" labelSpanL="3" labelSpanM="3" emptySpanL="0" emptySpanM="0" columnsL="3" columnsM="3">
+                    <f:content>
+                        <core:Title text="Filters"></core:Title>
+                        <!-- Filters -->
+                        <Label text="Employee ID"></Label>
+                        <Input id="oIpEmpid"></Input>
+                        <Label text="Designation"></Label>
+                        <Input id="oIpDesg"></Input>
+
+                        <!-- Sorters -->
+                        <core:Title text="Sort"></core:Title>
+                        <Label text="Sort Field"></Label>
+                        <ComboBox id="oCBSort">
+                            <items>
+                                <core:Item text="Name" key="Name"></core:Item>
+                                <core:Item text="Designation" key="Desig"></core:Item>
+                                <core:Item text="Salary" key="Salary"></core:Item>
+                                <core:Item text="Rating" key="Rating"></core:Item>
+                            </items>
+                        </ComboBox>
+                        <Label text="Sort Order"></Label>
+                        <RadioButtonGroup id="oRBGSort" selectedIndex="-1" columns="2">
+                            <buttons>
+                                <RadioButton text="Ascending"></RadioButton>
+                                <RadioButton text="Descending"></RadioButton>
+                            </buttons>
+                        </RadioButtonGroup>
+
+
+                        <!-- Grouping -->
+                        <core:Title text="Group"></core:Title>
+                        <Label text="Group Field"></Label>
+                        <ComboBox id="oCBGroup">
+                            <items>
+                                <core:Item text="Designation" key="Desig"></core:Item>
+                                <core:Item text="Rating" key="Rating"></core:Item>
+                            </items>
+                        </ComboBox>
+                        <Label text="Group Order"></Label>
+                        <RadioButtonGroup id="oRBGGroup" selectedIndex="-1" columns="2">
+                            <buttons>
+                                <RadioButton text="Ascending"></RadioButton>
+                                <RadioButton text="Descending"></RadioButton>
+                            </buttons>
+                        </RadioButtonGroup>
+                    </f:content>
+                </f:SimpleForm>
+                <FlexBox justifyContent="End">
+                    <Button text="Go" type="Emphasized" icon="sap-icon://accept" press="onSort"></Button>
+                    <Button text="Reset" type="Reject" icon="sap-icon://reset" class="sapUiTinyMarginBegin"></Button>
+                </FlexBox>
+
+            </Panel>
+
+            <Table id="oTabEmp" items="{/EmployeeSet}" class="sapUiSmallMargin" width="auto">
+                <headerToolbar>
+                    <Toolbar >
+                        <Title text="Employee Details"></Title>
+                    </Toolbar>
+                </headerToolbar>
+                <columns>
+                    <Column >
+                        <Text text="Employee ID"></Text>
+                    </Column>
+                    <Column >
+                        <Text text="Employee Name"></Text>
+                    </Column>
+                    <Column >
+                        <Text text="Designation"></Text>
+                    </Column>
+                    <Column >
+                        <Text text="Salary"></Text>
+                    </Column>
+                    <Column >
+                        <Text text="Rating"></Text>
+                    </Column>
+                </columns>
+                <items>
+                    <ColumnListItem type="Active" press="onPressRow">
+                        <Text text="{Empid}"></Text>
+                        <Text text="{Name}"></Text>
+                        <Text text="{Desig}"></Text>
+                        <Text text="{Salary}"></Text>
+                        <Text text="{Rating}"></Text>
+                    </ColumnListItem>
+                </items>
+            </Table>
+
+            <!-- Selected Employee Details -->
+            <f:SimpleForm id="oSFEmpDetails" title="Selected Employee Details" editable="false" layout="ResponsiveGridLayout" labelSpanL="3" labelSpanM="3" emptySpanL="0" emptySpanM="0" columnsL="3" columnsM="3">
+                <f:content>
+                    <Label text="Employee ID"></Label>
+                    <Text text="{Empid}"></Text>
+                    <Label text="Employee Name"></Label>
+                    <Text text="{Name}"></Text>
+                    <Label text="Employee Designation"></Label>
+                    <Text text="{Desig}"></Text>
+                </f:content>
+            </f:SimpleForm>
+
+
+        </content>
+        <footer>
+            <Bar>
+                <contentRight>
+                    <Button text="Go to 18th View" type="Emphasized" press="goToView18"></Button>
+                </contentRight>
+            </Bar>
+        </footer>
+
+    </Page>
+</mvc:View>

@@ -1,0 +1,47 @@
+<mvc:View xmlns:table="sap.ui.table" controllerName="com.ak.sapui5app.controller.View22"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:l="sap.ui.layout"
+    xmlns:core="sap.ui.core"
+    xmlns:f= "sap.ui.layout.form">
+
+    <Page id = "page22" title ="View 22 - Association, Navigation" showNavButton="true" navButtonPress="OnGoBack">
+        <content>
+
+            <!-- <Table items="{/EmployeeSet}">
+                <headerToolbar>
+                    <Toolbar >
+                        <Title text="Employee Details"></Title>
+                    </Toolbar>
+                </headerToolbar>
+                <columns>
+                    <Column >
+                        <Text text="Employee ID"></Text>
+                    </Column>
+                    <Column >
+                        <Text text="Employee Name"></Text>
+                    </Column>
+                    <Column >
+                        <Text text="Designation"></Text>
+                    </Column>
+                </columns>
+                <items>
+                    <ColumnListItem >
+                        <Text text="{Empid}"></Text>
+                        <Text text="{Name}"></Text>
+                        <Text text="{Desig}"></Text>
+                    </ColumnListItem>
+                </items>
+            </Table> -->
+
+        </content>
+        <footer>
+            <Bar>
+                <contentRight>
+                    <Button text="Go to 23rd View" type="Emphasized" press="goToView23"></Button>
+                </contentRight>
+            </Bar>
+        </footer>
+
+    </Page>
+</mvc:View>

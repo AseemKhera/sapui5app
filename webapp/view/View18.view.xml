@@ -1,0 +1,58 @@
+<mvc:View xmlns:table="sap.ui.table" controllerName="com.ak.sapui5app.controller.View18"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:l="sap.ui.layout"
+    xmlns:core="sap.ui.core"
+    xmlns:f= "sap.ui.layout.form">
+
+    <Page id = "page18" title ="View 18 - Read Operation - Show Details on Next Page " showNavButton="true" navButtonPress="OnGoBack">
+        <content>
+            <ObjectHeader title="{Name}" number="{salary}" numberUnit="INR">
+                <attributes>
+                    <ObjectAttribute title="Employee ID" text="{Empid}"></ObjectAttribute>
+                    <ObjectAttribute title="Designation" text="{Desig}"></ObjectAttribute>
+                </attributes>
+                <statuses>
+                    <ObjectStatus text="{status}"></ObjectStatus>
+                </statuses>
+            </ObjectHeader>
+
+            <IconTabBar>
+                <items>
+                    <IconTabFilter icon="sap-icon://hint">
+                        <f:SimpleForm id="oSFEmpDetails" title="Selected Employee Details" editable="false" layout="ResponsiveGridLayout" labelSpanL="3" labelSpanM="3" emptySpanL="0" emptySpanM="0" columnsL="3" columnsM="3">
+                            <f:content>
+                                <Label text="Employee ID"></Label>
+                                <Text text="{Empid}"></Text>
+                                <Label text="Employee Name"></Label>
+                                <Text text="{Name}"></Text>
+                                <Label text="Employee Designation"></Label>
+                                <Text text="{Desig}"></Text>
+                            </f:content>
+                        </f:SimpleForm>
+                    </IconTabFilter>
+                </items>
+            </IconTabBar>
+
+            <!-- <f:SimpleForm id="oSFEmpDetails" title="Selected Employee Details" editable="false" layout="ResponsiveGridLayout" labelSpanL="3" labelSpanM="3" emptySpanL="0" emptySpanM="0" columnsL="3" columnsM="3">
+                <f:content>
+                    <Label text="Employee ID"></Label>
+                    <Text text="{Empid}"></Text>
+                    <Label text="Employee Name"></Label>
+                    <Text text="{Name}"></Text>
+                    <Label text="Employee Designation"></Label>
+                    <Text text="{Desig}"></Text>
+                </f:content>
+            </f:SimpleForm> -->
+
+        </content>
+        <footer>
+            <Bar>
+                <contentRight>
+                    <Button text="Go to 19th View" type="Emphasized" press="goToView19"></Button>
+                </contentRight>
+            </Bar>
+        </footer>
+
+    </Page>
+</mvc:View>

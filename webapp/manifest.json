@@ -204,6 +204,48 @@
           "target": [
             "TargetView16"
           ]
+        },
+        {
+          "name": "RouteView17",
+          "pattern": "seventeenthview",
+          "target": [
+            "TargetView17"
+          ]
+        },
+        {
+          "name": "RouteView18",
+          "pattern": "eighteenthview/{key}",
+          "target": [
+            "TargetView18"
+          ]
+        },
+        {
+          "name": "RouteView19",
+          "pattern": "Nineteenthview",
+          "target": [
+            "TargetView19"
+          ]
+        },
+        {
+          "name": "RouteView20",
+          "pattern": "Twenteithview",
+          "target": [
+            "TargetView20"
+          ]
+        },
+        {
+          "name": "RouteView21",
+          "pattern": "Twentyfirstview",
+          "target": [
+            "TargetView21"
+          ]
+        },
+        {
+          "name": "RouteView22",
+          "pattern": "Twentysecondview",
+          "target": [
+            "TargetView22"
+          ]
         }
       ],
       "targets": {
@@ -270,6 +312,30 @@
         "TargetView16": {
           "id": "View16",
           "name": "View16"
+        },
+        "TargetView17": {
+          "id": "View17",
+          "name": "View17"
+        },
+        "TargetView18": {
+          "id": "View18",
+          "name": "View18"
+        },
+        "TargetView19": {
+          "id": "View19",
+          "name": "View19"
+        },
+        "TargetView20": {
+          "id": "View20",
+          "name": "View20"
+        },
+        "TargetView21": {
+          "id": "View21",
+          "name": "View21"
+        },
+        "TargetView22": {
+          "id": "View22",
+          "name": "View22"
         }
       }
     },

@@ -7,8 +7,27 @@
 
     <Page id = "page16" title ="View 16 - Filtering " showNavButton="true" navButtonPress="OnGoBack">
         <content>
+            <Panel headerText="Filter / Sort Employees" width="auto" class="sapUiSmallMargin" expandable="true" expanded="true">
 
-            <!-- <Table items="{/EmployeeSet}">
+                <f:SimpleForm editable="true" layout="ResponsiveGridLayout" labelSpanL="4" labelSpanM="4" emptySpanL="4" emptySpanM="4">
+                    <f:content>
+                        <!-- Input -->
+                        <Label text="Employee ID"></Label>
+                        <Input id="oIpEmpid">
+                        </Input>
+                        <Label text="Designation"></Label>
+                        <Input id="oIpDesg"></Input>
+                    </f:content>
+                </f:SimpleForm>
+                <FlexBox justifyContent="End">
+                    <Button text="Go" type="Emphasized" icon="sap-icon://accept" press="onFilter"></Button>
+                    <Button text="Reset" type="Reject" icon="sap-icon://reset" class="sapUiTinyMarginBegin"></Button>
+                </FlexBox>
+
+            </Panel>
+
+
+            <Table id="oTabEmp" items="{/EmployeeSet}" class="sapUiSmallMargin" width="auto">
                 <headerToolbar>
                     <Toolbar >
                         <Title text="Employee Details"></Title>
@@ -32,7 +51,7 @@
                         <Text text="{Desig}"></Text>
                     </ColumnListItem>
                 </items>
-            </Table> -->
+            </Table>
 
         </content>
         <footer>

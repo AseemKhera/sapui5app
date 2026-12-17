@@ -65,6 +65,30 @@ sap.ui.define([
 
         goToView16: function () {
             this.getOwnerComponent().getRouter().navTo("RouteView16")
+        },
+        goToView17: function () {
+            this.getOwnerComponent().getRouter().navTo("RouteView17")
+        },
+        goToView18: function () {
+            this.getOwnerComponent().getRouter().navTo("RouteView18")
+        },
+        goToView19: function () {
+            this.getOwnerComponent().getRouter().navTo("RouteView19")
+        },
+        goToView20: function () {
+            this.getOwnerComponent().getRouter().navTo("RouteView20")
+        },
+        goToView21: function () {
+            this.getOwnerComponent().getRouter().navTo("RouteView21")
+        },
+        goToView22: function () {
+            this.getOwnerComponent().getRouter().navTo("RouteView22")
+        },
+        goToView23: function () {
+            this.getOwnerComponent().getRouter().navTo("RouteView23")
+        },
+        goToView24: function () {
+            this.getOwnerComponent().getRouter().navTo("RouteView24")
         }
 
     });
